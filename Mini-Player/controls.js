@@ -81,6 +81,8 @@ function GetCurrentAudio(){
 *       The track index to load
 */
 function LoadTrack(track_id){
+    track_id = Number.parseInt(track_id);
+
     if (selected_id !== null){
         StopTrack();
     }
