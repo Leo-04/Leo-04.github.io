@@ -112,8 +112,10 @@ tracks.addEventListener("dragover", (event) => {
     drag_move(event.clientY);
 });
 tracks.addEventListener("touchmove", (event) => {
-    event.preventDefault();
-    drag_move(event.touches[0].clientY);
+    if (dragged_item !== null){
+        event.preventDefault();
+        drag_move(event.touches[0].clientY);
+    }
 });
 
 tracks.addEventListener("drop", (event) => {event.preventDefault();});
